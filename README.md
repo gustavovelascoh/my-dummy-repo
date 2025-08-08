@@ -1,2 +1,2 @@
 # my-dummy-repo
-Repo for testing
+Repo for testing cloning with mirror and bare options
